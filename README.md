@@ -1,5 +1,8 @@
 # Gather
 
+![Gather · Project House](assets/project-house-hero.svg)
+
+
 A mobile-friendly event polling app for finding a time, organizing sessions, and collecting choices from a group. Share a poll link and participants can respond with their name without creating an account.
 
 **[Open the live site](https://gather-event-polls.benclawbot.chatgpt.site/)**
