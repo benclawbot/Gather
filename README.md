@@ -1,6 +1,6 @@
 # Gather
 
-![Gather · Project House](assets/project-house-hero.svg)
+![Gather · Project House](assets/project-house-research-hero.webp)
 
 
 A mobile-friendly event polling app for finding a time, organizing sessions, and collecting choices from a group. Share a poll link and participants can respond with their name without creating an account.
